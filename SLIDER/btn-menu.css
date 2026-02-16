@@ -1,0 +1,40 @@
+@charset "UTF-8";
+#btn-menu {
+    width: 30px;
+    height: 30px;
+    border-radius: 2px;
+    border: 1px solid #ccc;
+    background: transparent;
+    cursor: pointer;
+    transition: .3s;
+    display: none;
+}
+
+.linha {
+    width: 18px;
+    height: 1px;
+    background-color:#ccc;
+    display: block;
+    margin: 3px auto;
+    position: relative;
+    transform-origin: center;
+    transition: .2s;
+}
+
+button.ativar {
+    border: 1px solid red;
+}
+
+button.ativar .linha:nth-child(1) {
+transform: translateY(3.6px) rotate(-45deg);
+background-color: red;
+}
+
+button.ativar .linha:nth-child(3) {
+transform: translateY(-3.6px) rotate(45deg);
+background-color: red;
+}
+
+button.ativar .linha:nth-child(2) {
+width: 0;
+}
